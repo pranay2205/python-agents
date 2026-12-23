@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "python-agents",
+			"path": "../python-agents"
+		}
+	]
+}

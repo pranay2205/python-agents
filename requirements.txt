@@ -1,0 +1,14 @@
+langchain>=1.0.0
+langgraph
+langchain-nvidia-ai-endpoints>=0.3.0
+langchain-openai
+langchain-google-genai
+langchain-anthropic
+langchain-community
+ddgs
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+pydantic-settings
